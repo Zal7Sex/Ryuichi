@@ -1,1 +1,1 @@
-https://guestbook-michel-graphic-audio.trycloudflare.com
+http://panel2.ryuichi.cv:2000
