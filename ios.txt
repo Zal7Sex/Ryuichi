@@ -1,1 +1,1 @@
-https://stops-shopper-adapters-purple.trycloudflare.com
+http://panel2.ryuichi.cv:2000
